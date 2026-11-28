@@ -13,10 +13,6 @@ Key features:
 
 Live demo: https://abhilikescheese-pixel.github.io/Coral-Calc/
 
-### Screenshots
-
-![Coral-Calc Screenshot 1](images/Screenshot%202026-11-14%20190716.png)
-
 ## Getting Started
 
 ### Dependencies
@@ -44,6 +40,9 @@ Live demo: https://abhilikescheese-pixel.github.io/Coral-Calc/
 
 No license was used when making this project.
 
+### Screenshots
+
+![Coral-Calc Screenshot 1](images/Screenshot%202026-11-14%20190716.png)
 
 
 ![Coral-Calc Screenshot 2](images/Screenshot%202026-11-15%20102144.png)
