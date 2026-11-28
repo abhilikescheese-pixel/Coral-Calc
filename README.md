@@ -14,6 +14,12 @@ To access the website please use the link below:
 troubleshooting:
 -if the website is not loading please reload the tab if the problem consists please close the tab and reopen it.
 
+Dependencies:
+Any modern web browser such as (Chrome, Firefox, Edge, Safari)
+
+installing:
+Visit the live demo at https://abhilikescheese-pixel.github.io/Coral-Calc/
+
 License:
 -No license was used when making this project
 
