@@ -27,10 +27,5 @@ NOTE - I used AI when making the css for the buttons and the html for the title.
 
 I used a tutorial by KennyYipCode :https://www.youtube.com/watch?v=KM8PIiqq97c&list=PLnKe36F30Y4a6fpvpxyzEvmKEVkPHvKlX
 
-<img width="170" height="206" alt="image" src="https://github.com/user-attachments/assets/a5bba497-fcbc-4618-af1e-98ab66d093e3" />
+![Coral-Calc Screenshot](images/full-page.png)
 
-
-<img width="160" height="37" alt="image" src="https://github.com/user-attachments/assets/77f64fa0-5f70-441c-b278-f1e38e875b50"/>
-
-
-<img width="599" height="317" alt="image" src="https://github.com/user-attachments/assets/6528aaeb-4b94-4d04-9c69-13c9139809b5" />
