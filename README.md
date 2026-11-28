@@ -4,7 +4,7 @@ A simple calculator app themed about coral and the sea.
 
 ## Description
 
-Coral-Calc is a calculator web app themed around coral and the sea.
+Coral-Calc is a calculator website themed around coral and the sea.
 
 Key features:
 - A nice modern design for the buttons
@@ -29,7 +29,7 @@ Live demo: https://abhilikescheese-pixel.github.io/Coral-Calc/
 
 ## Help
 
-* If the website is not loading, please reload the tab. If the problem persists, close the tab and reopen it.
+* If the website is not loading, please reload the tab. If the problem keeps happening, close the tab and reopen it.
 
 ## Credits
 
