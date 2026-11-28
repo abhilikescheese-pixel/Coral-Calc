@@ -36,5 +36,6 @@ NOTE - I used AI when making the css for the buttons and the html for the title.
 I used a tutorial by KennyYipCode :https://www.youtube.com/watch?v=KM8PIiqq97c&list=PLnKe36F30Y4a6fpvpxyzEvmKEVkPHvKlX
 
 Image of the project:
-![Coral-Calc Screenshot](Screenshot 2026-11-14 190716.png)
+![Coral-Calc Screenshot](images/Screenshot%202026-11-14%20190716.png)
+
 
